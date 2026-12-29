@@ -2,6 +2,8 @@
 
 A one-tap arcade game. Your frog spins on a lily pad: leap to the next pad before yours sinks.
 
+**[Play Lily Leap](https://lily-leap-two.vercel.app)**: free, nothing to install, works on phones and computers.
+
 ![Lily Leap gameplay](docs/gameplay.png)
 
 ## How to play
