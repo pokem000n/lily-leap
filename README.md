@@ -17,10 +17,12 @@ A one-tap arcade game. Your frog spins on a lily pad: leap to the next pad befor
 
 There are six frogs to unlock and five pond zones. Your best score is saved in your browser.
 
-## Run it yourself
-
-Download `index.html` and open it in a browser. The whole game is in that one file, with no build step and nothing to install.
-
 ## Credits
 
 Produced and published by **Alif Al Shifat**, in association with **Go Game Ltd**.
+
+## Copyright
+
+© 2026 Alif Al Shifat. All rights reserved. The code and artwork may not be copied, republished or sold without written permission.
+
+The bundled fonts, Lilita One and Nunito, belong to their own authors and are used under the SIL Open Font License.
